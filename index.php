@@ -58,7 +58,7 @@ $books = [
 
     <h1>PHP-Bookstore</h1>
     <h2>Danh sách sách</h2>
-    <p>Version 1.0</p>
+    <p>Version 2.0</p>
 
     <table>
         <thead>
