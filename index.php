@@ -12,7 +12,7 @@ $books = [
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>PHP-Bookstore</title>
+    <title>PHP-Bookstore CI/CD</title>
 
     <style>
         body {
@@ -58,7 +58,7 @@ $books = [
 
     <h1>PHP-Bookstore</h1>
     <h2>Danh sách sách</h2>
-    <p>Version 2.0</p>
+    <p>Version 3.0</p>
 
     <table>
         <thead>
